@@ -1,0 +1,1 @@
+Filter 1: ON LSC Fc 450 Hz Gain -9.0 dB Q 0.5
